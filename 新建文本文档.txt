@@ -1,0 +1,11 @@
+sk-876072fb7cba486398734a542d6b2eec
+
+
+cat > ~/.openclaw/openclaw.json << EOF
+{
+  "provider": "deepseek",
+  "api_key": "sk-876072fb7cba486398734a542d6b2eec",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-chat"
+}
+EOF
