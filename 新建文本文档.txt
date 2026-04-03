@@ -1,11 +1,4 @@
-sk-876072fb7cba486398734a542d6b2eec
-
-
-cat > ~/.openclaw/openclaw.json << EOF
-{
-  "provider": "deepseek",
-  "api_key": "sk-876072fb7cba486398734a542d6b2eec",
-  "base_url": "https://api.deepseek.com",
-  "model": "deepseek-chat"
-}
-EOF
+import openai
+openai.api_key=" sk-69fce8940b254915bafa8689ffcd8196"
+completion = openai.ChatCompletion.create(model="deepseek-chat",messages=[{"role": "user", "content": "你好"}])，
+print(completion.choices[0].message.content)
